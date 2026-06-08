@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Work App V2</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<body>
+
+<div id="home" class="page">
+<h2>Dashboard</h2>
+
+<button class="big-btn" onclick="openPage('labour')">Labour</button>
+<button class="big-btn" onclick="openPage('material')">Material</button>
+<button class="big-btn" onclick="openPage('bill')">Bill</button>
+<button class="big-btn" onclick="openPage('profit')">Profit / Loss</button>
+<button class="big-btn" onclick="openPage('reports')">Reports</button>
+</div>
+
+<div id="labour" class="page hidden">
+<button class="back-btn" onclick="openPage('home')">Back</button>
+<h2>Labour</h2>
+
+<input id="l_name" placeholder="Name">
+<input id="l_amount" type="number" placeholder="Amount">
+<input id="l_date" type="date">
+
+<button class="big-btn" onclick="addData('labour')">Add</button>
+
+<h3>Name Patch</h3>
+<input id="l_search" placeholder="Search Name" oninput="render('labour')">
+
+<div id="labour_list"></div>
+</div>
+
+<div id="material" class="page hidden">
+<button class="back-btn" onclick="openPage('home')">Back</button>
+<h2>Material</h2>
+
+<input id="m_name" placeholder="Name">
+<input id="m_amount" type="number" placeholder="Amount">
+<input id="m_date" type="date">
+
+<button class="big-btn" onclick="addData('material')">Add</button>
+
+<h3>Name Patch</h3>
+<input id="m_search" placeholder="Search Name" oninput="render('material')">
+
+<div id="material_list"></div>
+</div>
+
+<div id="bill" class="page hidden">
+<button class="back-btn" onclick="openPage('home')">Back</button>
+<h2>Bill</h2>
+
+<input id="b_name" placeholder="Site Name">
+<input id="b_amount" type="number" placeholder="Amount">
+<input id="b_date" type="date">
+
+<button class="big-btn" onclick="addData('bill')">Add</button>
+
+<h3>Name Patch</h3>
+<input id="b_search" placeholder="Search Name" oninput="render('bill')">
+
+<div id="bill_list"></div>
+</div>
+
+<div id="profit" class="page hidden">
+<button class="back-btn" onclick="openPage('home')">Back</button>
+<h2>Profit / Loss</h2>
+<div id="profit_box"></div>
+</div>
+
+<div id="reports" class="page hidden">
+<button class="back-btn" onclick="openPage('home')">Back</button>
+<h2>Reports</h2>
+
+<div id="reportsList"></div>
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
